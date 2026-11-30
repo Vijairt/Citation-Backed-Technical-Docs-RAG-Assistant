@@ -8,6 +8,12 @@ A retrieval-augmented generation (RAG) assistant for technical documentation tha
 
 The default implementation is dependency-light and runs locally. An optional OpenAI adapter and Streamlit interface are included for richer generation and interactive exploration.
 
+## Demo
+
+The following mock run shows the Streamlit workflow: an indexed documentation folder, a technical question, a grounded answer, inline citations, and the retrieved source context.
+
+![Citation-Backed Technical Docs RAG Assistant demo](demo/rag-assistant-demo.svg)
+
 ## Why this project exists
 
 Technical documentation assistants need more than semantic similarity. They must preserve enough source structure to make answers useful and verifiable:
